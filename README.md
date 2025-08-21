@@ -1,10 +1,14 @@
 Репозиторий для централизованного хранения конфигураций
 
-##Инструменты и материалы, которые пригодятся для выполнения задания
-*[Spring Cloud Config](https://docs.spring.io/spring-cloud-config/docs/current/reference/html/)
-*[Краткое введение в конфигурацию Spring Cloud](https://www.baeldung.com/spring-cloud-configuration)
+## Инструменты и материалы, которые пригодятся для выполнения задания
 
-#Задание
+* [Spring Cloud Config](https://docs.spring.io/spring-cloud-config/docs/current/reference/html/)
+
+* [Краткое введение в конфигурацию Spring Cloud](https://www.baeldung.com/spring-cloud-configuration)
+
+
+# Задание
+
 Необходимо настроить Spring Cloud Config Server для получения конфигурации из репозитория. Для этого необходимо создать отдельное приложение с зависимостью spring-cloud-config-server. Проверить возвращаемые конфигурации с помощью http-запросов.
 
 После этого создать Spring Boot приложение с spring-boot-web-starter и spring-cloud-starter-config. Добавить метод контроллера, который будет возвращать параметр конфигурации, полученный с сервера конфигурации.
